@@ -3,6 +3,10 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import 'bootstrap/dist/css/bootstrap.min.css'; // Add this line
+import emailjs from '@emailjs/browser';
+
+emailjs.init('DVgXaCqgDDAYg1VOb'); // Add this line after imports in index.js
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
